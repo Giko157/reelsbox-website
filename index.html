@@ -3,110 +3,386 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ReelsBox, der Geldbeutel für deine Reels</title>
-<meta name="description" content="Sammle Videos aus TikTok, YouTube, Instagram und Facebook an einem Ort und schick ganze Ordner mit einem Link an Freunde.">
+<title>ReelsBox: Reels sammeln und in eigenen Ordnern speichern</title>
+<meta name="description" content="Reels und Videos aus Instagram, TikTok, YouTube und Facebook sammeln und über „Teilen“ in eigene Ordner speichern. Kostenlos für Android und iPhone.">
+<link rel="canonical" href="https://reelsbox.de/">
 <link rel="alternate" hreflang="de" href="https://reelsbox.de/">
 <link rel="alternate" hreflang="en" href="https://reelsbox.de/en/">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="alternate" hreflang="x-default" href="https://reelsbox.de/en/">
+<meta name="theme-color" content="#111B21">
+<meta name="apple-itunes-app" content="app-id=6824975745">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=1795488478964">
+<link rel="stylesheet" href="/aussehen.css?v=cf769cc082">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ReelsBox">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="ReelsBox: Reels sammeln und in eigenen Ordnern speichern">
+<meta property="og:description" content="Reels und Videos aus Instagram, TikTok, YouTube und Facebook sammeln und über „Teilen“ in eigene Ordner speichern. Kostenlos für Android und iPhone.">
+<meta property="og:url" content="https://reelsbox.de/">
+<meta property="og:image" content="https://reelsbox.de/bilder/reelsbox-vorschau-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ReelsBox: Reels sammeln und speichern, in eigenen Ordnern">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ReelsBox: Reels sammeln und in eigenen Ordnern speichern">
+<meta name="twitter:description" content="Reels und Videos aus Instagram, TikTok, YouTube und Facebook sammeln und über „Teilen“ in eigene Ordner speichern. Kostenlos für Android und iPhone.">
+<meta name="twitter:image" content="https://reelsbox.de/bilder/reelsbox-vorschau-de.jpg">
+<meta name="twitter:image:alt" content="ReelsBox: Reels sammeln und speichern, in eigenen Ordnern">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://reelsbox.de/#organisation",
+   "name": "evele GmbH",
+   "url": "https://reelsbox.de/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://reelsbox.de/bilder/reelsbox-app-symbol-512.png",
+    "width": 512,
+    "height": 512
+   },
+   "email": "support@reelsbox.de",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Am Josefaschacht 5",
+    "postalCode": "66346",
+    "addressLocality": "Püttlingen",
+    "addressCountry": "DE"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@reelsbox.de",
+    "availableLanguage": [
+     "German",
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://reelsbox.de/#website",
+   "name": "ReelsBox",
+   "url": "https://reelsbox.de/",
+   "inLanguage": [
+    "de",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://reelsbox.de/#organisation"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://reelsbox.de/#seite",
+   "url": "https://reelsbox.de/",
+   "name": "ReelsBox: Reels sammeln und in eigenen Ordnern speichern",
+   "description": "Reels und Videos aus Instagram, TikTok, YouTube und Facebook sammeln und über „Teilen“ in eigene Ordner speichern. Kostenlos für Android und iPhone.",
+   "inLanguage": "de",
+   "isPartOf": {
+    "@id": "https://reelsbox.de/#website"
+   },
+   "publisher": {
+    "@id": "https://reelsbox.de/#organisation"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://reelsbox.de/#app",
+   "name": "ReelsBox",
+   "description": "Reels und Videos aus Instagram, TikTok, YouTube und Facebook sammeln und über „Teilen“ in eigene Ordner speichern. Kostenlos für Android und iPhone.",
+   "url": "https://reelsbox.de/",
+   "operatingSystem": "Android, iOS",
+   "applicationCategory": "ProductivityApplication",
+   "applicationSubCategory": "Lifestyle",
+   "inLanguage": [
+    "de",
+    "en"
+   ],
+   "image": "https://reelsbox.de/bilder/reelsbox-app-symbol-512.png",
+   "screenshot": "https://reelsbox.de/bilder/reelsbox-app-startseite-ordner-de-720.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.reelsbox.app",
+    "https://apps.apple.com/de/app/id6824975745"
+   ],
+   "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.reelsbox.app",
+    "https://apps.apple.com/de/app/id6824975745"
+   ],
+   "publisher": {
+    "@id": "https://reelsbox.de/#organisation"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<header class="top"><a class="brand" href="/"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#25D366"/><path d="M12 18h24v16a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z" fill="#fff"/><path d="M10 14a2 2 0 0 1 2-2h24a2 2 0 0 1 2 2v4H10z" fill="#E7FCE3"/><path d="M21 23.5v8l7-4z" fill="#128C7E"/></svg><span>ReelsBox</span></a><a class="lang" href="/en/" hreflang="en" lang="en">English</a></header>
-<main class="home">
+<a class="springen" href="#inhalt">Zum Inhalt springen</a>
+<div class="buehne kopf-leiste">
+<header class="kopf">
+  <a class="marke" href="/"><picture><source type="image/webp" srcset="/bilder/reelsbox-app-symbol-64.webp"><img src="/bilder/reelsbox-app-symbol-64.png" width="32" height="32" alt=""></picture>ReelsBox</a>
+  <nav aria-label="Hauptnavigation"><a href="#so-gehts">So geht's</a><a href="#beste">Funktionen</a><a href="#figuren">Boxi und Bixi</a><a href="#fragen">Fragen</a></nav>
+  <details class="sprache">
+    <summary aria-label="DE, Sprache wählen">DE <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <ul class="liste">
+      <li><a href="/" aria-current="page" lang="de" hreflang="de">Deutsch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a></li>
+      <li><a href="/en/" lang="en" hreflang="en">English</a></li>
+    </ul>
+  </details>
+  <a class="knopf" href="#laden">App laden</a>
+</header>
+</div>
+<main id="inhalt">
+<section class="held buehne">
+  <div class="innen">
+    <div>
+      <h1>Reels speichern, die du wirklich wiederfindest</h1>
+      <p class="unter">ReelsBox ist eine kostenlose App für Android und iPhone. Teile Reels aus Instagram, TikTok, YouTube und Facebook an ReelsBox und leg sie in eigene Ordner.</p>
 
-<section class="hero"><div class="wrap hero-grid">
-  <div class="hero-text">
-    <p class="kicker">Der Geldbeutel für deine Reels</p>
-    <h1>Alle Reels. <span class="hl">Ein Ort.</span></h1>
-    <p class="lead">Sammle Videos aus TikTok, YouTube, Instagram und Facebook in deinen eigenen Ordnern und schick sie mit einem Link an Freunde. Ein Tipp auf „Teilen“ genügt.</p>
-    <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.reelsbox.app&amp;hl=de" target="_blank" rel="noopener"><img src="/img/badge-play-de.png" alt="Bei Google Play laden" width="646" height="194"></a><a href="https://apps.apple.com/de/app/id6824975745" target="_blank" rel="noopener"><img src="/img/badge-appstore-de.svg" alt="Im App Store laden" width="120" height="40"></a></div>
-    <p class="note">Kostenlos · ohne Werbung · für Android und iPhone</p>
+      <div class="stores">
+  <a class="store" href="https://play.google.com/store/apps/details?id=com.reelsbox.app"><picture><source type="image/webp" srcset="/bilder/google-play-badge-de.webp"><img src="/bilder/google-play-badge-de.png" width="160" height="48" alt="Jetzt bei Google Play"></picture></a>
+  <a class="store" href="https://apps.apple.com/de/app/id6824975745"><img src="/bilder/app-store-badge-de.svg" width="144" height="48" alt="Laden im App Store"></a>
+</div>
+      <p class="ohne">Ohne Konto. ReelsBox speichert den Link, nicht das Video.</p>
+
+      <div class="zwei">
+        <div class="hl">
+          <div class="bild"><picture><source type="image/avif" srcset="/bilder/foto-japan-tokio-240.avif 240w, /bilder/foto-japan-tokio-360.avif 360w" sizes="(min-width: 900px) 260px, 96px"><source type="image/webp" srcset="/bilder/foto-japan-tokio-240.webp 240w, /bilder/foto-japan-tokio-360.webp 360w" sizes="(min-width: 900px) 260px, 96px"><img src="/bilder/foto-japan-tokio-360.jpg" srcset="/bilder/foto-japan-tokio-240.jpg 240w, /bilder/foto-japan-tokio-360.jpg 360w" sizes="(min-width: 900px) 260px, 96px" width="360" height="448" alt="" decoding="async"></picture>
+            <span class="leute"><span style="background:#54656F">M</span><span style="background:#0B6A8F">T</span><span style="background:#6B5300">+2</span></span></div>
+          <div><span class="pille neu">Neu</span><b>Gemeinsame Ordner für eure Reise</b><p>Ein Link in die Gruppe, und alle legen ihre Reels in euren gemeinsamen Japan-Ordner.</p></div>
+        </div>
+        <div class="hl">
+          <div class="bild ki"><img class="bixi" src="/bilder/reelsbox-bixi.svg" width="120" height="108" alt="" decoding="async"></div>
+          <div><span class="pille ki">KI · freiwillig</span><b>Bixi sortiert für dich</b><p>Du teilst ein Reel, Bixi legt es in den passenden Ordner. Gerade kostenlos.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="galerie">
+      <div class="streifen" role="region" tabindex="0" aria-label="Bilder aus der App">
+        <picture><source type="image/avif" srcset="/bilder/reelsbox-app-startseite-ordner-de-360.avif 360w, /bilder/reelsbox-app-startseite-ordner-de-720.avif 720w" sizes="260px"><source type="image/webp" srcset="/bilder/reelsbox-app-startseite-ordner-de-360.webp 360w, /bilder/reelsbox-app-startseite-ordner-de-720.webp 720w" sizes="260px"><img src="/bilder/reelsbox-app-startseite-ordner-de-720.jpg" srcset="/bilder/reelsbox-app-startseite-ordner-de-360.jpg 360w, /bilder/reelsbox-app-startseite-ordner-de-720.jpg 720w" sizes="260px" width="720" height="1600" alt="Startseite von ReelsBox mit Suchfeld und Ordnern wie Rezepte und KI sortiert" fetchpriority="high"></picture>
+        <picture><source type="image/avif" srcset="/bilder/reelsbox-teilen-ordner-waehlen-de-360.avif 360w, /bilder/reelsbox-teilen-ordner-waehlen-de-720.avif 720w" sizes="260px"><source type="image/webp" srcset="/bilder/reelsbox-teilen-ordner-waehlen-de-360.webp 360w, /bilder/reelsbox-teilen-ordner-waehlen-de-720.webp 720w" sizes="260px"><img src="/bilder/reelsbox-teilen-ordner-waehlen-de-720.jpg" srcset="/bilder/reelsbox-teilen-ordner-waehlen-de-360.jpg 360w, /bilder/reelsbox-teilen-ordner-waehlen-de-720.jpg 720w" sizes="260px" width="720" height="1600" alt="Fenster In ReelsBox speichern: ein Reel mit Lasagne, darunter die Ordner KI sortiert, Rezepte und Reiseideen" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/avif" srcset="/bilder/reelsbox-ki-bixi-sortiert-de-360.avif 360w, /bilder/reelsbox-ki-bixi-sortiert-de-720.avif 720w" sizes="260px"><source type="image/webp" srcset="/bilder/reelsbox-ki-bixi-sortiert-de-360.webp 360w, /bilder/reelsbox-ki-bixi-sortiert-de-720.webp 720w" sizes="260px"><img src="/bilder/reelsbox-ki-bixi-sortiert-de-720.jpg" srcset="/bilder/reelsbox-ki-bixi-sortiert-de-360.jpg 360w, /bilder/reelsbox-ki-bixi-sortiert-de-720.jpg 720w" sizes="260px" width="720" height="1600" alt="Bixi hat 6 Reels einsortiert, darunter die Lasagne in Rezepte" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/avif" srcset="/bilder/reelsbox-ordner-rezepte-de-360.avif 360w, /bilder/reelsbox-ordner-rezepte-de-720.avif 720w" sizes="260px"><source type="image/webp" srcset="/bilder/reelsbox-ordner-rezepte-de-360.webp 360w, /bilder/reelsbox-ordner-rezepte-de-720.webp 720w" sizes="260px"><img src="/bilder/reelsbox-ordner-rezepte-de-720.jpg" srcset="/bilder/reelsbox-ordner-rezepte-de-360.jpg 360w, /bilder/reelsbox-ordner-rezepte-de-720.jpg 720w" sizes="260px" width="720" height="1600" alt="Ordner Rezepte mit der Lasagne vorn, daneben Reels und gelbe Notizen" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/avif" srcset="/bilder/reelsbox-reel-pasta-mit-notiz-de-360.avif 360w, /bilder/reelsbox-reel-pasta-mit-notiz-de-720.avif 720w" sizes="260px"><source type="image/webp" srcset="/bilder/reelsbox-reel-pasta-mit-notiz-de-360.webp 360w, /bilder/reelsbox-reel-pasta-mit-notiz-de-720.webp 720w" sizes="260px"><img src="/bilder/reelsbox-reel-pasta-mit-notiz-de-720.jpg" srcset="/bilder/reelsbox-reel-pasta-mit-notiz-de-360.jpg 360w, /bilder/reelsbox-reel-pasta-mit-notiz-de-720.jpg 720w" sizes="260px" width="720" height="1600" alt="Gespeichertes Reel mit gelber Notiz und „Kurz gesagt“ von Bixi" loading="lazy" decoding="async"></picture>
+      </div>
+      <p class="hinweis">Zur Seite wischen</p>
+    </div>
   </div>
-  <div class="hero-phones">
-    <figure class="phone back"><img src="/img/de-hero-teilen.webp" alt="Speichern-Fenster von ReelsBox: „KI sortiert“ ist für ein geteiltes Instagram-Reel schon ausgewählt" width="600" height="1334" fetchpriority="high"></figure>
-    <figure class="phone front"><img src="/img/de-hero-ordner.webp" alt="ReelsBox-Startseite mit Ordnern wie KI sortiert, Rezepte, Workout zu Hause und Reiseideen" width="600" height="1334" fetchpriority="high"></figure>
+</section>
+<section class="sogehts" id="so-gehts">
+  <div class="innen">
+    <div>
+      <h2>So speicherst du ein Reel in einem Ordner</h2>
+      <p class="fliess">ReelsBox merkt sich Link, Titel und Vorschaubild. Das Video lädt die App nicht herunter, es bleibt bei Instagram, TikTok, YouTube oder Facebook. Ein Tipp öffnet es dort wieder.</p>
+      <p class="fliess">Webseiten, Fotos, PDFs und Notizen legst du genauso ab. Speichern, Ordner, Suche und das Verschicken ganzer Ordner gehen ohne Konto und kosten nichts. ReelsBox kommt von der evele GmbH aus Püttlingen.</p>
+      <p class="anleitung">Schritt für Schritt erklärt:</p>
+      <p class="app-rahmen"><a href="/instagram-reels-speichern/">Instagram</a><a href="/tiktok-videos-speichern/">TikTok</a><a href="/youtube-videos-speichern/">YouTube</a><a href="/facebook-reels-speichern/">Facebook</a></p>
+    </div>
+    <ol class="schritte">
+      <li>Tippe im Reel auf Teilen.</li>
+      <li>Wähle ReelsBox.</li>
+      <li>Tippe auf einen Ordner. Fertig.</li>
+    </ol>
   </div>
-</div></section>
-<section class="band"><div class="wrap band-grid">
-  <div class="band-item"><span class="band-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></span><strong>Aus jeder App teilen</strong><span>TikTok, YouTube, Instagram, Facebook und mehr.</span></div>
-  <div class="band-item"><span class="band-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><strong>Eigene Ordner</strong><span>Mit App-Logo, Emoji oder eigenem Foto.</span></div>
-  <div class="band-item"><span class="band-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10.5 13.5"/><path d="M21 3 14.5 21l-4-7.5L3 9.5z"/></svg></span><strong>Ordner verschicken</strong><span>Ein Link, und Freunde sehen alle deine Reels.</span></div>
-  <div class="band-item"><span class="band-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span><strong>Ohne Konto loslegen</strong><span>Keine Werbung. Ein Konto brauchst du nur für die KI.</span></div>
-</div></section>
-<section class="intro"><div class="wrap">
-  <h2 class="section-title">ReelsBox in 20 Sekunden</h2>
-  <figure class="intro-video">
-    <video muted loop playsinline preload="none" poster="/img/erklaer-de.webp" data-src="/video/erklaer-de.mp4" width="540" height="960" aria-label="Erklärvideo: Songs sammeln und ordnen, Reels aus Instagram, TikTok, YouTube und Facebook speichern, suchen"></video>
-    <button type="button" class="sound" data-on="Ton an" data-off="Ton aus" aria-pressed="false">🔇 Ton an</button>
-  </figure>
-</div></section>
-<section class="features"><div class="wrap">
-  <h2 class="section-title">Das kann ReelsBox</h2>
-  <div class="feature">
-    <div class="feature-text"><h3>Teilen in 3 Taps</h3><p>Im Video auf „Teilen“ tippen, ReelsBox wählen, Ordner aussuchen. Fertig. ReelsBox merkt sich nur den Link.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-04-teilen.webp" data-src="/video/de-teilen.mp4" width="600" height="1334" aria-label="Speichern-Fenster mit Ordner-Auswahl, Bild und Sprachnotiz"></video></figure></div>
+</section>
+
+<section class="geschichte linie" id="geschichte">
+  <div class="innen">
+    <h2 class="augenbraue">Warum es ReelsBox gibt</h2>
+    <div class="chatband" aria-hidden="true">
+      <span>instagram.com/reel/C8xQ2…</span>
+      <span>tiktok.com/@kochen/video/7391…</span>
+      <span>Das Rezept nachkochen!</span>
+      <span>youtube.com/shorts/aK3…</span>
+      <span>instagram.com/reel/C9tB…</span>
+    </div>
+    <p class="zitat">„Ich habe mir Reels von Instagram, TikTok, YouTube und Facebook an mein zweites WhatsApp-Konto geschickt. Wiedergefunden habe ich sie trotzdem nicht.“</p>
+    <div class="unten">
+      <div class="texte"><p class="fliess">Jedes Rezept und jedes Reiseziel landete in einem Chat mit mir selbst. Nach ein paar Wochen war das eine lange Liste ohne Ordnung, und das eine Reel, das ich suchte, fand ich nie. Darum habe ich ReelsBox gebaut. Ordner statt Chat, und eine Suche, die auch meine Notizen kennt.</p>
+      <p class="fliess"><span class="pille bald">Kommt bald</span>Als Nächstes bekommt Boxi KI. Er soll deine Ordner lesen und dir das Wichtigste sagen, ohne dass du jedes Reel noch einmal ansehen musst. Dann fragst du, und Boxi sucht für dich.</p></div>
+      <div class="wer"><picture><source type="image/webp" srcset="/bilder/reelsbox-app-symbol-128.webp"><img src="/bilder/reelsbox-app-symbol-128.png" width="128" height="128" alt="" loading="lazy" decoding="async"></picture><span><b>Giorgi</b>Gründer von ReelsBox</span></div>
+    </div>
   </div>
-  <div class="feature">
-    <div class="feature-text"><span class="badge">NEU: eigenes Ordnerfoto</span><h3>Ordner wie im Chat</h3><p>Sortiere nach Rezepten, Sport oder Reisen, mit App-Logo, Emoji oder eigenem Foto. Ein Tipp aufs Ordnerbild zeigt es groß.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-07-ordnerfoto.webp" data-src="/video/de-ordner.mp4" width="600" height="1334" aria-label="Große Vorschau des Ordnerfotos „Reiseideen“ mit den Knöpfen Öffnen, Bild ändern, Bearbeiten"></video></figure></div>
+</section>
+
+<section class="beste" id="beste">
+  <div class="innen">
+    <div class="kopfteil">
+      <h2>Das Beste an ReelsBox</h2>
+      <p class="unter">Gemeinsame Ordner und Bixi gibt es schon. Mit Boxi reden und die Reiseroute kommen bald.</p>
+    </div>
+    <div class="liste">
+      <div class="fn foto zusammen">
+        <div class="zeig"><picture><source type="image/avif" srcset="/bilder/foto-bucht-240.avif 240w, /bilder/foto-bucht-520.avif 520w" sizes="(min-width: 900px) 360px, 100vw"><source type="image/webp" srcset="/bilder/foto-bucht-240.webp 240w, /bilder/foto-bucht-520.webp 520w" sizes="(min-width: 900px) 360px, 100vw"><img src="/bilder/foto-bucht-520.jpg" srcset="/bilder/foto-bucht-240.jpg 240w, /bilder/foto-bucht-520.jpg 520w" sizes="(min-width: 900px) 360px, 100vw" width="520" height="390" alt="Eine Bucht mit türkisem Wasser aus einem gespeicherten Reel" loading="lazy" decoding="async"></picture>
+          <span class="leute"><span style="background:#54656F">M</span><span style="background:#0B6A8F">T</span><span style="background:#6B5300">A</span><span style="background:#111B21">+2</span></span></div>
+        <div class="t"><span class="pille neu">Neu</span><h3>Zusammen sammeln</h3><p>Ein Link in die Gruppe, und alle legen ihre Reels in denselben Ordner. Jeder sieht, was die anderen gefunden haben.</p><p class="weiter-fn"><a href="/zusammen-sammeln/">Reels mit Freunden sammeln</a></p></div>
+      </div>
+      <div class="fn ki">
+        <div class="zeig"><img class="bixi" src="/bilder/reelsbox-bixi.svg" width="120" height="108" alt="Bixi" loading="lazy" decoding="async"><div class="kurz"><b>Kurz gesagt</b>Nudeln in Sahne und Zitrone, fertig in 15 Minuten. Parmesan erst am Schluss dazu.</div></div>
+        <div class="t"><h3>Bixi räumt für dich auf</h3><p>Bixi ist die KI in ReelsBox. Sie liest Titel und Vorschaubild und legt das Reel in den passenden Ordner. Gibt es keinen, legt sie einen an, und ändern kannst du alles. Einschalten musst du sie selbst: im Profil unter „ReelsBox AI“, mit einem Code per E-Mail, ohne Passwort. Gerade kostenlos, mit 100 Sortierungen im Monat.</p><p class="weiter-fn"><a href="/reels-sortieren/">Reels sortieren und wiederfinden</a></p></div>
+      </div>
+      <div class="fn link">
+        <div class="zeig"><div class="blase-link"><picture><source type="image/avif" srcset="/bilder/foto-pasta-240.avif 240w, /bilder/foto-pasta-520.avif 520w" sizes="40px"><source type="image/webp" srcset="/bilder/foto-pasta-240.webp 240w, /bilder/foto-pasta-520.webp 520w" sizes="40px"><img src="/bilder/foto-pasta-520.jpg" srcset="/bilder/foto-pasta-240.jpg 240w, /bilder/foto-pasta-520.jpg 520w" sizes="40px" width="520" height="402" alt="" loading="lazy" decoding="async"></picture><span><b>Rezepte · 24 Reels</b>share.reelsbox.de/k7Qm2xTa</span></div></div>
+        <div class="t"><h3>Einen ganzen Ordner verschicken</h3><p>Ein Link, und deine Freunde sehen den Ordner im Browser, auch ohne App. Nach 30 Tagen wird der Link gelöscht.</p><p class="weiter-fn"><a href="/ordner-teilen/">Ordner per Link teilen</a></p></div>
+      </div>
+      <div class="paar-klein">
+        <div class="fn notiz">
+          <div class="zeig"><div class="such"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#54656F" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>parmesan</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#54656F" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div></div>
+          <div class="t"><h3>Deine Notiz an jedem Reel</h3><p>Schreib oder sprich dazu, warum du es gespeichert hast. Die Suche findet auch das.</p></div>
+        </div>
+        <div class="fn woche">
+          <div class="zeig"><div class="kreise"><span class="kreis">KW48</span><span class="kreis top">Top 10</span></div></div>
+          <div class="t"><h3>Deine Woche als Story</h3><p>Jeden Sonntag eine kurze Story mit dem, was du gesammelt hast. Bald auch mit deinen zehn besten Reels.</p></div>
+        </div>
+      </div>
+      <div class="fn schlicht">
+        <div class="t"><h3>Ohne Konto und kostenlos</h3><p>Speichern, Ordner verschicken und Suchen gehen ohne Konto und bleiben kostenlos. Ein Konto brauchst du nur für Bixi. Deine eigenen Ordner liegen auf deinem Handy.</p></div>
+      </div>
+      <p class="ausserdem">Außerdem: YouTube-Ordner laufen als Playlist, Gelöschtes liegt erst einmal im Papierkorb, und mit der Sicherung als Datei ziehst du aufs nächste Handy um.</p>
+
+      <div class="bald-kopf">
+        <h3>Bald in ReelsBox</h3>
+        <p>Daran arbeiten wir gerade. Noch ist nichts davon in der App.</p>
+      </div>
+      <div class="fn frage">
+        <div class="zeig">
+          <div class="chat">
+            <p class="ich">Was koche ich heute Abend?</p>
+            <div class="antwort"><picture><source type="image/webp" srcset="/bilder/reelsbox-boxi-240.webp 240w, /bilder/reelsbox-boxi-480.webp 480w" sizes="38px"><img class="boxi" src="/bilder/reelsbox-boxi-480.png" srcset="/bilder/reelsbox-boxi-240.png 240w, /bilder/reelsbox-boxi-480.png 480w" sizes="38px" width="480" height="448" alt="" loading="lazy" decoding="async"></picture><p><picture><source type="image/avif" srcset="/bilder/foto-lasagne-240.avif 240w, /bilder/foto-lasagne-520.avif 520w" sizes="52px"><source type="image/webp" srcset="/bilder/foto-lasagne-240.webp 240w, /bilder/foto-lasagne-520.webp 520w" sizes="52px"><img class="mini" src="/bilder/foto-lasagne-520.jpg" srcset="/bilder/foto-lasagne-240.jpg 240w, /bilder/foto-lasagne-520.jpg 520w" sizes="52px" width="520" height="390" alt="" loading="lazy" decoding="async"></picture>In deinem Ordner Rezepte liegt eine Lasagne. Drei Reels, bei einem steht deine Notiz.</p></div>
+            <p class="so">So soll es aussehen.</p>
+          </div>
+        </div>
+        <div class="t"><span class="pille bald">Kommt bald</span><h3>Frag Boxi</h3><p>Bald kannst du Boxi fragen. Er sucht dir aus deinem Rezepte-Ordner etwas für heute Abend heraus oder stellt aus deinem Sport-Ordner ein Workout zusammen.</p></div>
+      </div>
+      <div class="fn reise">
+        <div class="zeig">
+          <div class="moodboard">
+            <span><picture><source type="image/avif" srcset="/bilder/foto-japan-tokio-240.avif 240w, /bilder/foto-japan-tokio-360.avif 360w" sizes="(min-width: 900px) 200px, 50vw"><source type="image/webp" srcset="/bilder/foto-japan-tokio-240.webp 240w, /bilder/foto-japan-tokio-360.webp 360w" sizes="(min-width: 900px) 200px, 50vw"><img src="/bilder/foto-japan-tokio-360.jpg" srcset="/bilder/foto-japan-tokio-240.jpg 240w, /bilder/foto-japan-tokio-360.jpg 360w" sizes="(min-width: 900px) 200px, 50vw" width="360" height="448" alt="" loading="lazy" decoding="async"></picture><i>1</i></span>
+            <span><picture><source type="image/avif" srcset="/bilder/foto-japan-fuji-240.avif 240w, /bilder/foto-japan-fuji-440.avif 440w" sizes="(min-width: 900px) 200px, 50vw"><source type="image/webp" srcset="/bilder/foto-japan-fuji-240.webp 240w, /bilder/foto-japan-fuji-440.webp 440w" sizes="(min-width: 900px) 200px, 50vw"><img src="/bilder/foto-japan-fuji-440.jpg" srcset="/bilder/foto-japan-fuji-240.jpg 240w, /bilder/foto-japan-fuji-440.jpg 440w" sizes="(min-width: 900px) 200px, 50vw" width="440" height="548" alt="" loading="lazy" decoding="async"></picture><i>2</i></span>
+            <span><picture><source type="image/avif" srcset="/bilder/foto-japan-kyoto-240.avif 240w, /bilder/foto-japan-kyoto-460.avif 460w" sizes="(min-width: 900px) 200px, 50vw"><source type="image/webp" srcset="/bilder/foto-japan-kyoto-240.webp 240w, /bilder/foto-japan-kyoto-460.webp 460w" sizes="(min-width: 900px) 200px, 50vw"><img src="/bilder/foto-japan-kyoto-460.jpg" srcset="/bilder/foto-japan-kyoto-240.jpg 240w, /bilder/foto-japan-kyoto-460.jpg 460w" sizes="(min-width: 900px) 200px, 50vw" width="460" height="574" alt="" loading="lazy" decoding="async"></picture><i>3</i></span>
+            <span><picture><source type="image/avif" srcset="/bilder/foto-japan-torii-240.avif 240w, /bilder/foto-japan-torii-360.avif 360w" sizes="(min-width: 900px) 200px, 50vw"><source type="image/webp" srcset="/bilder/foto-japan-torii-240.webp 240w, /bilder/foto-japan-torii-360.webp 360w" sizes="(min-width: 900px) 200px, 50vw"><img src="/bilder/foto-japan-torii-360.jpg" srcset="/bilder/foto-japan-torii-240.jpg 240w, /bilder/foto-japan-torii-360.jpg 360w" sizes="(min-width: 900px) 200px, 50vw" width="360" height="448" alt="" loading="lazy" decoding="async"></picture><i>4</i></span>
+          </div>
+        </div>
+        <div class="t"><span class="pille bald">Kommt bald</span><h3>Deine Reise als Route oder Video</h3><p>Bald macht Boxi aus den Orten in deinem Japan-Ordner eine Route, als Moodboard zum Durchblättern oder als kurzes Video. Videos von anderen kommen nicht hinein.</p><p class="klein-hinweis">Jedes Video kostet einzeln, den Preis siehst du vorher.</p></div>
+      </div>
+    </div>
   </div>
-  <div class="feature">
-    <div class="feature-text"><h3>Mit Bild und Notiz</h3><p>Bei TikTok und YouTube kommen Vorschaubild und Titel von selbst. Dazu eigene Bilder, Notizen, Suchwörter und Sprachnotizen.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-03-rezepte.webp" data-src="/video/de-rezepte.mp4" width="600" height="1334" aria-label="Ordner „Rezepte“ mit großen Karten, Vorschaubild und Notiz"></video></figure></div>
+</section>
+
+<section class="figuren" id="figuren">
+  <div class="innen">
+    <h2>Lern Boxi und Bixi kennen</h2>
+    <p class="unter">Boxi ist das Gesicht der App. Bixi ist die KI, die sortiert.</p>
+    <div class="gespraech">
+      <div class="spricht boxi">
+        <picture><source type="image/webp" srcset="/bilder/reelsbox-boxi-240.webp 240w, /bilder/reelsbox-boxi-480.webp 480w" sizes="130px"><img class="boxi" src="/bilder/reelsbox-boxi-480.png" srcset="/bilder/reelsbox-boxi-240.png 240w, /bilder/reelsbox-boxi-480.png 480w" sizes="130px" width="480" height="448" alt="Boxi" loading="lazy" decoding="async"></picture>
+        <div class="blase">
+          <h3>Boxi</h3>
+          <p class="rolle">Bald dein Assistent</p>
+          <p>Bald kannst du dich mit Boxi unterhalten, und er erzählt dir selbst, was er kann. Nur so viel vorweg: Er wird deine Ordner kennen und das eine Reel finden, das du gerade brauchst. Lass dich überraschen.</p>
+          <span class="pille bald">Kommt bald</span>
+        </div>
+      </div>
+      <div class="spricht bixi">
+        <img class="bixi" src="/bilder/reelsbox-bixi.svg" width="120" height="108" alt="Bixi" loading="lazy" decoding="async">
+        <div class="blase">
+          <h3>Bixi</h3>
+          <p class="rolle">Boxis Schwester, mit KI</p>
+          <p>Bixi kann lesen. Sie sortiert neue Reels in deine Ordner, legt passende Ordner selbst an und schreibt dazu, worum es geht. Sie arbeitet nur, wenn du sie einschaltest.</p>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="feature">
-    <div class="feature-text"><h3>Schnell wiederfinden</h3><p>Die Suche findet Ordner und Einträge aus allen Ordnern. Ein Tipp öffnet das Video wieder.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-05-suche.webp" data-src="/video/de-suche.mp4" width="600" height="1334" aria-label="Suche nach „Re“: Ordner und Einträge mit Vorschaubild aus allen Ordnern"></video></figure></div>
+</section>
+
+<section class="warum linie">
+  <div class="innen">
+    <div>
+      <h2>Warum nicht einfach bei Instagram oder TikTok speichern?</h2>
+      <div class="orte">
+        <div class="ort" style="border-top-color:#E1306C"><span>Instagram</span><small>Gespeichert</small></div>
+        <div class="ort" style="border-top-color:#111B21"><span>TikTok</span><small>Favoriten</small></div>
+        <div class="ort" style="border-top-color:#FF0000"><span>YouTube</span><small>Playlists</small></div>
+        <div class="ort" style="border-top-color:#1877F2"><span>Facebook</span><small>Gespeichert</small></div>
+      </div>
+    </div>
+    <div>
+      <p>Instagram merkt sich nur Instagram, TikTok nur TikTok. Wer Instagram-Reels und TikTok-Videos speichert, sucht später an zwei Orten. Mit YouTube und Facebook sind es vier.</p>
+      <p>In ReelsBox liegt alles zusammen, in Ordnern, die du selbst anlegst. Mit Vorschaubild, Titel und deiner Notiz. Das Video bleibt dort, wo es ist.</p>
+      <p>Und du findest es wieder. Mit Bixi kennt die Suche sogar den Text auf den Vorschaubildern, und bald kannst du Boxi einfach fragen.</p>
+    </div>
   </div>
-  <div class="feature">
-    <div class="feature-text"><span class="badge">NEU</span><h3>Ordner als Playlist</h3><p>Mehrere YouTube-Videos in einem Ordner? Ein Tipp auf „Playlist abspielen“, und YouTube spielt sie nacheinander ab.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-06-playlist.webp" data-src="/video/de-playlist.mp4" width="600" height="1334" aria-label="Ordner „Musik“ mit dem Knopf „Playlist abspielen (7)“"></video></figure></div>
+</section>
+
+<section class="fragen linie" id="fragen">
+  <div class="innen">
+    <div>
+      <h2>Häufige Fragen</h2>
+    </div>
+    <div>
+      <div class="liste-f">
+        <details><summary>Wie speichere ich Instagram-Reels in Ordnern?</summary><p>Tippe im Reel auf Teilen und wähle ReelsBox. Dann tippst du auf den Ordner, in den es soll. Bei TikTok, YouTube und Facebook geht es genauso.</p></details>
+        <details><summary>Lädt ReelsBox Videos herunter?</summary><p>Nein. ReelsBox speichert den Link mit Titel und Vorschaubild. Das Video bleibt bei Instagram, TikTok, YouTube oder Facebook, ein Tipp öffnet es dort.</p></details>
+        <details><summary>Was kostet ReelsBox?</summary><p>Speichern, Ordner, Suche, Ordner verschicken und gemeinsame Ordner kosten nichts. Bixi, die KI, ist gerade kostenlos, mit 100 Sortierungen im Monat.</p></details>
+        <details><summary>Brauche ich ein Konto?</summary><p>Nein. Ein Konto brauchst du nur für Bixi. Es heißt ReelsBox AI, und du meldest dich mit einem Code per E-Mail an, ohne Passwort.</p></details>
+      </div>
+      <p class="mehr"><a href="/fragen/">Alle Fragen und Antworten</a></p>
+    </div>
   </div>
-  <div class="feature">
-    <div class="feature-text"><span class="badge">NEU</span><h3>Deine eigene Reihenfolge</h3><p>Tippe auf „Reihenfolge ändern“, halte einen Eintrag kurz und schieb ihn nach oben oder unten. Die Playlist übernimmt deine Reihenfolge.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-09-reihenfolge.webp" data-src="/video/de-reihenfolge.mp4" width="600" height="1334" aria-label="Reihenfolge ändern: Das Lied „Nova Sun: Dachterrasse“ wird nach oben geschoben"></video></figure></div>
+</section>
+
+<section class="daten linie" id="daten">
+  <div class="innen">
+    <div>
+      <h2>Deine Daten</h2>
+      <p class="kern">ReelsBox lädt keine Videos herunter. Gespeichert wird der Link mit Titel und Vorschaubild.</p>
+      <p class="mehr"><a href="/datenschutz/">Datenschutzerklärung</a></p>
+    </div>
+    <ul>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111B21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Speichern, Ordner und Teilen gehen ohne Konto. Deine eigenen Ordner liegen auf deinem Handy.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111B21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Gemeinsame Ordner liegen auf unserem Server in Deutschland. Hat einen Ordner 12 Monate lang niemand geöffnet, löschen wir ihn dort.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111B21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ordner verschicken läuft über unseren Server in Deutschland, der Link wird nach 30 Tagen gelöscht.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111B21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Für Bixi brauchst du ein Konto bei ReelsBox AI. Sortiert wird mit der KI Claude von Anthropic. Anthropic nutzt die Daten nicht zum Training seiner KI.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111B21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Alles darüber hinaus nur, wenn du es selbst nutzt oder zustimmst: Nachrichten an uns und später Statistiken, mit denen wir die App verbessern.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111B21" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Wir verkaufen deine Daten nicht.</span></li>
+    </ul>
   </div>
-  <div class="feature">
-    <div class="feature-text"><span class="badge">NEU</span><h3>Woher kommen deine Reels?</h3><p>Im Profil siehst du, wie viele Einträge aus TikTok, Instagram, YouTube und anderen Apps stammen. Gezählt wird nur auf deinem Handy.</p></div>
-    <div class="feature-media"><figure class="phone"><video muted loop playsinline preload="none" poster="/img/de-08-statistik.webp" data-src="/video/de-statistik.mp4" width="600" height="1334" aria-label="Profil mit der Karte „Woher deine Einträge kommen“: Balken für YouTube, TikTok, Instagram, PDF und weitere Quellen"></video></figure></div>
+</section>
+
+<section class="schluss" id="laden">
+  <div class="innen">
+    <div class="zwei-figuren"><picture><source type="image/webp" srcset="/bilder/reelsbox-boxi-240.webp 240w, /bilder/reelsbox-boxi-480.webp 480w" sizes="110px"><img class="boxi" src="/bilder/reelsbox-boxi-240.png" srcset="/bilder/reelsbox-boxi-240.png 240w, /bilder/reelsbox-boxi-480.png 480w" sizes="110px" width="480" height="448" alt="" loading="lazy"></picture><img class="bixi" src="/bilder/reelsbox-bixi.svg" width="120" height="108" alt="" loading="lazy"></div>
+    <h2>Hol dir ReelsBox</h2>
+    <p>Kostenlos für Android und iPhone.</p>
+    <div class="stores">
+  <a class="store" href="https://play.google.com/store/apps/details?id=com.reelsbox.app"><picture><source type="image/webp" srcset="/bilder/google-play-badge-de.webp"><img src="/bilder/google-play-badge-de.png" width="160" height="48" alt="Jetzt bei Google Play" loading="lazy"></picture></a>
+  <a class="store" href="https://apps.apple.com/de/app/id6824975745"><img src="/bilder/app-store-badge-de.svg" width="144" height="48" alt="Laden im App Store" loading="lazy"></a>
+</div>
   </div>
-</div></section>
-<section class="more"><div class="wrap">
-  <h2 class="section-title">Und noch mehr</h2>
-  <div class="more-grid">
-    <div><strong>Sicherung als Datei</strong><span>Zum Aufbewahren oder für ein neues Handy.</span></div>
-    <div><strong>Auch Fotos und Dateien</strong><span>PDF, Word, Excel und PowerPoint gleich mit ablegen.</span></div>
-    <div><strong>Schon gespeichert?</strong><span>ReelsBox sagt Bescheid, wenn ein Video schon da ist.</span></div>
-  </div>
-</div></section>
-<section class="cta"><div class="wrap">
-  <h2>Deine Reels. <span class="hl">Endlich sortiert.</span></h2>
-  <p>Kostenlos, ohne Werbung, keine Anmeldung. Deine Reels bleiben auf deinem Handy.</p>
-  <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.reelsbox.app&amp;hl=de" target="_blank" rel="noopener"><img src="/img/badge-play-de.png" alt="Bei Google Play laden" width="646" height="194"></a><a href="https://apps.apple.com/de/app/id6824975745" target="_blank" rel="noopener"><img src="/img/badge-appstore-de.svg" alt="Im App Store laden" width="120" height="40"></a></div>
-  <p class="note">Kostenlos · ohne Werbung · für Android und iPhone</p>
-  <p class="follow">Folge ReelsBox</p>
-  <div class="social"><a href="https://www.instagram.com/reelsboxapp/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@reelsboxapp" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.6-.3-3.9-1.1v5.9c0 4-3.8 6.4-7.2 5.1-2.4-.9-3.7-3.5-3-6 .8-2.8 3.6-4.3 6.3-3.6v3.2c-1.3-.5-2.8.2-3.2 1.5-.4 1.4.6 2.9 2.1 2.9 1.3 0 2.2-1 2.2-2.4V3z"/></svg></a><a href="https://www.facebook.com/1409324085595600" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z"/></svg></a><a href="https://www.youtube.com/@reelsbox_app" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a></div>
-</div></section>
-<script>
-(function(){var v=document.querySelectorAll('video[data-src]');if(!v.length)return;
-var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function load(el){if(!el.src){el.src=el.getAttribute('data-src');}if(!calm){el.play().catch(function(){});}}
-if(!('IntersectionObserver' in window)){v.forEach(load);return;}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);}else if(e.target.src){e.target.pause();}});},{rootMargin:'200px'});
-v.forEach(function(el){io.observe(el);});})();
-(function(){var b=document.querySelector('.sound');if(!b)return;var v=b.parentNode.querySelector('video');
-b.addEventListener('click',function(){if(!v.src){v.src=v.getAttribute('data-src');}var on=v.muted;v.muted=!on;
-if(on){v.currentTime=0;}v.play().catch(function(){});b.setAttribute('aria-pressed',on?'true':'false');
-b.textContent=(on?'🔊 ':'🔇 ')+(on?b.getAttribute('data-off'):b.getAttribute('data-on'));});})();
-</script>
+</section>
 </main>
-<footer>
-<a href="/">Start</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/impressum/">Impressum</a> · <a href="/konto-loeschen/">Konto löschen</a>
-<div class="social"><a href="https://www.instagram.com/reelsboxapp/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@reelsboxapp" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.6-.3-3.9-1.1v5.9c0 4-3.8 6.4-7.2 5.1-2.4-.9-3.7-3.5-3-6 .8-2.8 3.6-4.3 6.3-3.6v3.2c-1.3-.5-2.8.2-3.2 1.5-.4 1.4.6 2.9 2.1 2.9 1.3 0 2.2-1 2.2-2.4V3z"/></svg></a><a href="https://www.facebook.com/1409324085595600" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z"/></svg></a><a href="https://www.youtube.com/@reelsbox_app" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a></div>
-<div class="small">© 2026 evele GmbH</div>
+<footer class="fuss mit-schluss">
+  <nav class="seiten" aria-label="Weitere Seiten">
+    <div><b>Reels speichern aus</b><a href="/instagram-reels-speichern/">Instagram</a><a href="/tiktok-videos-speichern/">TikTok</a><a href="/youtube-videos-speichern/">YouTube</a><a href="/facebook-reels-speichern/">Facebook</a></div>
+    <div><b>Mit ReelsBox</b><a href="/reels-sortieren/">Reels sortieren</a><a href="/rezepte-speichern/">Rezepte speichern</a><a href="/ordner-teilen/">Ordner teilen</a><a href="/zusammen-sammeln/">Zusammen sammeln</a></div>
+    <div><b>Hilfe</b><a href="/fragen/">Fragen und Antworten</a><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a><a href="/en/" lang="en" hreflang="en">English</a></div>
+  </nav>
+  <div class="firma">
+    <p><b>ReelsBox ist eine App der evele GmbH.</b>Am Josefaschacht 5, 66346 Püttlingen, Deutschland<br><a href="mailto:support@reelsbox.de">support@reelsbox.de</a></p>
+  </div>
+  <p class="copy">© 2026 evele GmbH</p>
 </footer>
 </body>
 </html>
